@@ -65,6 +65,7 @@ margin = [m for m in margin if (m[0], m[1]) <= last]
 
 ROMAN = ("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII "
          "XXVIII XXIX XXX XXXI XXXII XXXIII XXXIV XXXV XXXVI XXXVII XXXVIII XXXIX").split()
+GROUP = re.compile(r"^(?:Of [a-z].*(?:[^.]|etc\.)|[A-Z] ?\. ?—.+)$")
 sec_start = re.compile(r"^(\d{1,3})\.\s*(?=[A-Z(“\"])")
 
 chapters, sections = [], []
@@ -92,8 +93,9 @@ for pi, y, x, t in body:
         sections.append(cur)
         cur_ch["sections"].append(cur["num"])
         continue
-    # A short centred line between sections is a group heading ("Of theft", "Illustrations." excluded).
-    if 150 < x and len(s) < 80 and re.match(r"^Of [a-z]", s) and not s.endswith("."):
+    # A short centred line between sections is a group heading: "Of theft", "Of causing miscarriage, etc.",
+    # "B.—Warrant of arrest" ("Illustrations." excluded). BNS Chapter IV opens with one in small letters, "of abetment".
+    if 150 < x and len(s) < 80 and (GROUP.match(s) or (s.startswith("of ") and not cur_ch["sections"])):
         cur_sub = s
         continue
     if cur is not None:

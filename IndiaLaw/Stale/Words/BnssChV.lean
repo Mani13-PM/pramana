@@ -137,7 +137,7 @@ def words : List (Nat × String × T) := [
   (61, "(1)", txt!"If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."),
   (61, "(2)", txt!"The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."),
   (62, "heading", txt!"Arrest to be made strictly according to Sanhita."),
-  (62, "", txt!"No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons")]
+  (62, "", txt!"No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest.")]
 
 /-- The same words as strings: `words` is these, each encoded by `txt!` while the file is read. -/
 def strings : List (Nat × String × String) := [
@@ -270,7 +270,7 @@ def strings : List (Nat × String × String) := [
   (61, "(1)", "If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."),
   (61, "(2)", "The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."),
   (62, "heading", "Arrest to be made strictly according to Sanhita."),
-  (62, "", "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons")]
+  (62, "", "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest.")]
 
 /-- These are the words of the official text Lean holds (`IndiaLaw.Bnss.Text.chV`), heading and subdivisions in order. -/
 theorem faithful : (Bnss.Text.chV.flatMap fun s => (s.num, "heading", s.heading) :: s.subs.map fun x => (s.num, x.path, x.text)) = strings := by decide +kernel

@@ -32,6 +32,6 @@ theorem powers_highCourt : powersOf all .highCourt = 25 := by decide +kernel
 theorem powers_accused : powersOf all .accused = 25 := by decide +kernel
 
 /-- Rules that name both who acts and whom it acts on. -/
-theorem both_sides : ((all.filter (fun r => r.actor != .nobody && r.target != .nobody)).foldl (· + ·.items) 0) = 634 := by decide +kernel
+theorem both_sides : ((all.filter (fun r => r.actor != .nobody && r.target != .nobody)).foldl (· + ·.items) 0) = 633 := by decide +kernel
 
 end IndiaLaw.Acts.Rules.Bnss

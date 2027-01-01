@@ -134,6 +134,6 @@ def chV : List SectionText := [
       ⟨"(1)", .subsection, "If a person in lawful custody escapes or is rescued, the person from whose custody he escaped or was rescued may immediately pursue and arrest him in any place in India."⟩,
       ⟨"(2)", .subsection, "The provisions of section 44 shall apply to arrests under sub-section (1) although the person making any such arrest is not acting under a warrant and is not a police officer having authority to arrest."⟩] },
   { num := 62, heading := "Arrest to be made strictly according to Sanhita.", subs := [
-      ⟨"", .body, "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest. A.—Summons"⟩] }]
+      ⟨"", .body, "No arrest shall be made except in accordance with the provisions of this Sanhita or any other law for the time being in force providing for arrest."⟩] }]
 
 end IndiaLaw.Bnss.Text
