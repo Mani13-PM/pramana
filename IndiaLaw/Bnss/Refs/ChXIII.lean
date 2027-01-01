@@ -3,7 +3,7 @@ import IndiaLaw.Index
 namespace IndiaLaw.Bnss.Refs
 open IndiaLaw
 
-/-- The references made in chapter XIII (152). -/
+/-- The references made in chapter XIII (148). -/
 def chXIII : List Ref := [
   ⟨⟨"bnss", 173, "(1)(ii)/proviso"⟩, ⟨"bns", 64, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 173, "(1)(ii)/proviso"⟩, ⟨"bns", 65, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 69, section 70, section 71, section 74, section 75, section 76, section 77, section 78, section 79 or section 124 of the Bharatiya Nyaya Sanhita, 2023"⟩,
@@ -126,10 +126,6 @@ def chXIII : List Ref := [
   ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bns", 68, ""⟩, "sections 64, 65, 66, 67, 68, 70, 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bns", 70, ""⟩, "sections 64, 65, 66, 67, 68, 70, 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bns", 71, ""⟩, "sections 64, 65, 66, 67, 68, 70, 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
-  ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bnss", 4, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bnss", 6, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bnss", 8, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 193, "(2)"⟩, ⟨"bnss", 10, ""⟩, "sections 4, 6, 8 or section 10"⟩,
   ⟨⟨"bnss", 193, "(3)(i)(g)"⟩, ⟨"bnss", 190, ""⟩, "section 190"⟩,
   ⟨⟨"bnss", 193, "(3)(i)(h)"⟩, ⟨"bns", 64, ""⟩, "sections 64, 65, 66, 67, 68, 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 193, "(3)(i)(h)"⟩, ⟨"bns", 65, ""⟩, "sections 64, 65, 66, 67, 68, 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,

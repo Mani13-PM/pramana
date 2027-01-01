@@ -3,7 +3,7 @@ import IndiaLaw.Index
 namespace IndiaLaw.Bnss.Refs
 open IndiaLaw
 
-/-- The references made in chapter XXVI (71). -/
+/-- The references made in chapter XXVI (67). -/
 def chXXVI : List Ref := [
   ⟨⟨"bnss", 337, "(1)"⟩, ⟨"bnss", 244, "(1)"⟩, "sub-section (1) of section 244"⟩,
   ⟨⟨"bnss", 337, "(1)"⟩, ⟨"bnss", 244, "(2)"⟩, "sub-section (2) thereof"⟩,
@@ -71,10 +71,6 @@ def chXXVI : List Ref := [
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 68, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 70, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
   ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bns", 71, ""⟩, "section 64, section 65, section 66, section 67, section 68, section 70 or section 71 of the Bharatiya Nyaya Sanhita, 2023"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 4, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 6, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 8, ""⟩, "sections 4, 6, 8 or section 10"⟩,
-  ⟨⟨"bnss", 366, "(2)"⟩, ⟨"bnss", 10, ""⟩, "sections 4, 6, 8 or section 10"⟩,
   ⟨⟨"bnss", 366, "(3)"⟩, ⟨"bnss", 366, "(2)"⟩, "sub-section (2)"⟩]
 
 theorem chXXVI_resolve : chXXVI.all (Ref.resolves IndiaLaw.index) = true := by decide +kernel
