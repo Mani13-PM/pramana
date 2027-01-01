@@ -17,6 +17,11 @@ class Gazette(unittest.TestCase):
                     self.assertEqual(sections[n - 1]["text"][-len(row["last_words"]):], row["last_words"])
                     self.assertEqual(sections[n]["group"], row["next_heading"])
 
+    def test_no_proviso_inside_a_proviso(self):
+        for name, act in ACTS.items():
+            nested = [s["num"] for s in act["sections"] if any(u["path"].count("/proviso") > 1 for u in s["subs"])]
+            self.assertEqual(nested, [], name)
+
 
 if __name__ == "__main__":
     unittest.main()

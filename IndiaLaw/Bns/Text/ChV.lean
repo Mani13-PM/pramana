@@ -50,10 +50,10 @@ def chV : List SectionText := [
   { num := 65, heading := "Punishment for rape in certain cases.", subs := [
       ⟨"(1)", .subsection, "Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and shall also be liable to fine:"⟩,
       ⟨"(1)/proviso", .proviso, "Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:"⟩,
-      ⟨"(1)/proviso/proviso", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩,
+      ⟨"(1)/proviso#2", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩,
       ⟨"(2)", .subsection, "Whoever, commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine or with death:"⟩,
       ⟨"(2)/proviso", .proviso, "Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:"⟩,
-      ⟨"(2)/proviso/proviso", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩] },
+      ⟨"(2)/proviso#2", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩] },
   { num := 66, heading := "Punishment for causing death or resulting in persistent vegetative state of victim.", subs := [
       ⟨"", .body, "Whoever, commits an offence punishable under sub-section (1) or sub-section (2) of section 64 and in the course of such commission inflicts an injury which causes the death of the woman or causes the woman to be in a persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, or with death."⟩] },
   { num := 67, heading := "Sexual intercourse by husband upon his wife during separation.", subs := [
@@ -75,10 +75,10 @@ def chV : List SectionText := [
   { num := 70, heading := "Gang rape.", subs := [
       ⟨"(1)", .subsection, "Where a woman is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, and with fine:"⟩,
       ⟨"(1)/proviso", .proviso, "Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:"⟩,
-      ⟨"(1)/proviso/proviso", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩,
+      ⟨"(1)/proviso#2", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩,
       ⟨"(2)", .subsection, "Where a woman under eighteen years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person’s natural life, and with fine, or with death:"⟩,
       ⟨"(2)/proviso", .proviso, "Provided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:"⟩,
-      ⟨"(2)/proviso/proviso", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩] },
+      ⟨"(2)/proviso#2", .proviso, "Provided further that any fine imposed under this sub-section shall be paid to the victim."⟩] },
   { num := 71, heading := "Punishment for repeat offenders.", subs := [
       ⟨"", .body, "Whoever has been previously convicted of an offence punishable under section 64 or section 65 or section 66 or section 70 and is subsequently convicted of an offence punishable under any of the said sections shall be punished with imprisonment for life which shall mean imprisonment for the remainder of that person’s natural life, or with death."⟩] },
   { num := 72, heading := "Disclosure of identity of victim of certain offences, etc.", subs := [

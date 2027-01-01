@@ -24,6 +24,10 @@ def parse(*lines):
         return json.loads(out.read_text(encoding="utf-8"))["sections"]
 
 
+def paths(*lines):
+    return [u["path"] for u in parse(*((TEXT_X, line) for line in lines))[0]["subs"]]
+
+
 class GroupHeadings(unittest.TestCase):
     def test_heading_belongs_to_the_section_below(self):
         for heading in ("Of theft", "Of causing miscarriage, etc.", "B.—Warrant of arrest"):
@@ -41,6 +45,24 @@ class GroupHeadings(unittest.TestCase):
         line = (CENTRE_X, "of abetment")
         self.assertEqual(parse(line, (TEXT_X, "1. First section."))[0]["group"], "of abetment")
         self.assertEqual(parse((TEXT_X, "1. The offence"), line)[0]["text"], "The offence of abetment")
+
+
+class Provisos(unittest.TestCase):
+    def test_provisos_stand_side_by_side(self):
+        self.assertEqual(paths("1. (1) Rule.", "Provided that one.", "Provided further that two.", "Provided also that three."),
+                         ["(1)", "(1)/proviso", "(1)/proviso#2", "(1)/proviso#3"])
+
+    def test_proviso_after_the_clauses_of_a_proviso(self):     # as in BNSS 223(1)
+        self.assertEqual(paths("1. (1) Rule.", "Provided that—", "(a) one;", "(b) two.", "Provided further that three."),
+                         ["(1)", "(1)/proviso", "(1)/proviso(a)", "(1)/proviso(b)", "(1)/proviso#2"])
+
+    def test_proviso_to_an_explanation(self):
+        self.assertEqual(paths("1. Rule.", "Explanation.—Meaning.", "Provided that one.", "Provided further that two."),
+                         ["", "/expl1", "/expl1/proviso", "/expl1/proviso#2"])
+
+    def test_illustrations_after_the_clauses_of_a_proviso(self):     # as in BNS 30
+        self.assertEqual(paths("1. Rule.", "Provided that—", "(a) one;", "(b) two.", "Illustrations.", "(1) A does so."),
+                         ["", "/proviso", "/proviso(a)", "/proviso(b)", "/proviso/ill(1)"])
 
 
 if __name__ == "__main__":

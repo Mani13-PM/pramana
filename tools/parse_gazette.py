@@ -223,10 +223,15 @@ for sec in sections:
             continue
         if ILL.match(l):
             in_ill = True
+            if ctx:
+                del stack[ctx_depth:]     # the clauses of a proviso or Explanation have ended
             continue
         if PROV.match(l):
             in_ill = False
-            base = path() + (ctx if ctx and len(stack) == ctx_depth else "")
+            if ctx:
+                del stack[ctx_depth:]     # the clauses of a proviso or Explanation have ended
+            # A second proviso stands beside the first, not inside it: (1)/proviso, (1)/proviso#2
+            base = path() + re.sub(r"/proviso(#\d+)?$", "", ctx)
             k = base + "/proviso"
             prov_count[k] = prov_count.get(k, 0) + 1
             units.append([k + (f"#{prov_count[k]}" if prov_count[k] > 1 else ""), "proviso", "", [l]])
